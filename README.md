@@ -1,19 +1,21 @@
 # 🗳️ Hackerton 3.0 — Head of House Election
+
+
 ## 📸 Project Preview
 
-### 🗳️ Voting Interface
+###  Voting Interface
 
 ![Voting Interface](./screenshots/voting-interface.png)
 
-### 📊 Live Vote Results
+###  Live Vote Results
 
 ![Live Vote Results](./screenshots/live-results.png)
 
-### 🏆 Election Result
+###  Election Result
 
 ![Election Result](./screenshots/winner-modal.png)
 
-# 🎯 About The Project
+#  About The Project
 
 **Hackerton 3.0 — Head of House Election** is an interactive election application where housemates vote for one of two Head of House candidates from a fixed 20-person voter roll.
 
