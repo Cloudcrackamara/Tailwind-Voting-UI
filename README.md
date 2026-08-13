@@ -1,4 +1,17 @@
 # 🗳️ Hackerton 3.0 — Head of House Election
+## 📸 Project Preview
+
+### 🗳️ Voting Interface
+
+![Voting Interface](./screenshots/voting-interface.png)
+
+### 📊 Live Vote Results
+
+![Live Vote Results](./screenshots/live-results.png)
+
+### 🏆 Election Result
+
+![Election Result](./screenshots/winner-modal.png)
 
 # 🎯 About The Project
 
